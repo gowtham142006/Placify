@@ -1,43 +1,63 @@
+import {
+  BarChart3,
+  BrainCircuit,
+  ClipboardList,
+  Globe,
+  Layers,
+  Smartphone,
+} from "lucide-react";
 import SectionHeading from "../components/SectionHeading";
 import FeatureCard from "../components/FeatureCard";
 
 /* ── Data ── */
 const features = [
   {
-    icon: "🤖",
+    icon: BrainCircuit,
     title: "Machine Learning Model",
     description:
       "Uses classification algorithms trained on historical placement data to deliver accurate predictions.",
+    bgClass: "bg-indigo-50",
+    colorClass: "text-indigo-600",
   },
   {
-    icon: "📋",
+    icon: ClipboardList,
     title: "Comprehensive Input Form",
     description:
       "Collects academic scores, skill ratings, and relevant metrics through an intuitive, user-friendly interface.",
+    bgClass: "bg-violet-50",
+    colorClass: "text-violet-600",
   },
   {
-    icon: "📊",
+    icon: BarChart3,
     title: "Real-Time Results",
     description:
       "Instant predictions with clear outcomes — no wait times, no delays, fully responsive experience.",
+    bgClass: "bg-emerald-50",
+    colorClass: "text-emerald-600",
   },
   {
-    icon: "🌐",
+    icon: Globe,
     title: "Modern Web Stack",
     description:
       "Built with React, Spring Boot, and Python for a fast, scalable, and maintainable application.",
+    bgClass: "bg-sky-50",
+    colorClass: "text-sky-600",
   },
   {
-    icon: "📱",
+    icon: Smartphone,
     title: "Responsive Design",
     description:
       "Works seamlessly across all devices — desktop, tablet, and mobile — with a modern UI/UX.",
+    bgClass: "bg-rose-50",
+    colorClass: "text-rose-600",
   },
   {
-    icon: "🔄",
+    icon: Layers,
     title: "Extensible Architecture",
     description:
       "Modular design allows easy integration of new features, models, and data sources in the future.",
+    bgClass: "bg-amber-50",
+    colorClass: "text-amber-600",
   },
 ];
 
